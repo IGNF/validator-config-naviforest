@@ -1,0 +1,36 @@
+{
+  "name": "validator-config-naviforest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dépôt de gestion de la configuration de IGNF/validator pour la validation du standard national de données dessertes pour le transport de bois (Naviforest).",
+  "keywords": [
+    "validator",
+    "cnig",
+    "naviforest",
+    "sndd"
+  ],
+  "homepage": "https://github.com/IGNF/validator-config-naviforest#readme",
+  "bugs": {
+    "url": "https://github.com/IGNF/validator-config-naviforest/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IGNF/validator-config-naviforest.git"
+  },
+  "license": "AGPL-3.0-or-later",
+  "author": {
+    "name": "IGN"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "edit": "vce serve config",
+    "check": "vce check config",
+    "site": "vce site config _site",
+    "preversion": "npm run check"
+  },
+  "devDependencies": {
+    "validator-config-editor": "github:IGNF/validator-config-editor#v0.3.3"
+  }
+}
