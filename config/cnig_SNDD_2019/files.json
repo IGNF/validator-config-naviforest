@@ -4,6 +4,10 @@
     "title": "cnig_SNDD_2019",
     "description": "Standard National de données dessertes pour le transport de bois",
     "constraints": {},
+    "defaultOptions": {
+        "complexity-tolerance": "[[-1, 500, 500, 0.1, 50000], [200000, 1000, 1000, 10, 50000]]",
+        "encoding": "UTF-8"
+    },
     "files": [
         {
             "id": "4de3e95678ae7e4194845ffd719ca05f",

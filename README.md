@@ -27,6 +27,12 @@ Dépôt de gestion de la configuration de [IGNF/validator](https://github.com/IG
 
 * La base de données est exportée dans le dossier `config/` dans un format JSON attendu par [IGNF/validator](https://github.com/IGNF/validator).
 
+## Options de validation par défaut
+
+Le modèle `cnig_SNDD_2019` déclare dans la propriété `defaultOptions` de son `files.json` les seuils de complexité des géométries (`complexity-tolerance`, mêmes valeurs que `validator-config-gpu`) et l'encodage `UTF-8`. Aucun plugin n'est activé. Le validateur ([validator-cli](https://github.com/IGNF/validator) ≥ 4.7.5) les applique quand l'option n'est pas donnée en ligne de commande, qui reste prioritaire. Un validateur plus ancien ignore `defaultOptions`.
+
+Le `files.json` étant exporté de la base de données, la même propriété doit être ajoutée à l'outil d'export, sinon le prochain export l'efface.
+
 ## Remarques
 
 * La gestion des modèles directement en JSON devra elle aussi être envisagés. Pour l'heure, le modèle BDD/CSV offre une notion d'héritage non présente en JSON qui facilite la gestion des standards pour les différentes catégories de SUP.
